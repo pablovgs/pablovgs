@@ -6,6 +6,8 @@ Salut, moi c'est Pablo. J'étudie l'informatique en école d'ingénieurs, je con
 
 Je cherche une **alternance en data / IA à partir de septembre 2027**.
 
+Mon portfolio : **[pablovgs.github.io](https://pablovgs.github.io)**
+
 ### Projets
 
 <p align="center">

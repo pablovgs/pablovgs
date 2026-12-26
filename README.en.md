@@ -6,6 +6,8 @@ Hi, I'm Pablo. I study computer science in engineering school, build useful tool
 
 I'm looking for a **data / AI apprenticeship starting in September 2027**.
 
+My portfolio: **[pablovgs.github.io/en](https://pablovgs.github.io/en/)**
+
 ### Projects
 
 <p align="center">
